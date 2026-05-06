@@ -58,7 +58,7 @@ indicatif = "0.18.0"
 indoc = "2.0.5"
 libc = "0.2.154"
 log = "0.4.21"
-openssl = "0.10.72"
+openssl = "0.10.79"
 owo-colors = { version = "4" }
 regex = "1.10.4"
 # For the same rationale as https://github.com/coreos/rpm-ostree/commit/27f3f4b77a15f6026f7e1da260408d42ccb657b3
